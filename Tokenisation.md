@@ -10,9 +10,9 @@ The tokens used during pre-processing are collected from Registers to fill the t
 - If the CurrentToken is '"' then it will add '"' to the current token then cycle through the upcoming letters adding them to the current token until a second '"' is hit or the end of the Statement is reached. The current token is then added to the list of tokens. i.e "text inside quotation marks" will be added to the list of tokens as it's whole self, quotation marks include. Tokenisation then skips to the next letter after the second '"'
 - If this last step is reached then the current letter is added to the current token and it skips to the next letter
 
-For instance concat(+(12 13) "text") would be turned into the following list with the default MagicJSON Registers:
+For instance concat(+(12 13) "text and more text") would be turned into the following list with the default MagicJSON Registers:
 
-concat, (, +, (, 12, 13, ), "text", )
+concat  (  +  (  12  13  )  "text and more text"  )
 
 
 

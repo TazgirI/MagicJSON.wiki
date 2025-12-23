@@ -2,6 +2,8 @@ To build a [[Statement]], every Statement is Tokenised before being fed into the
 
 Each file is processed letter by letter through the following loop: 
 
+### Loop
+
 (EndChar and SoloChar, are Registers (lists) that are filled with specific letters by MagicJSON and any supplementary mods when the server starts)
 
 - CurrentToken is a string (list of letters) that is made from sequential letters being added to it

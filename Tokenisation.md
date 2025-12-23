@@ -14,15 +14,15 @@ For instance concat(+(12 13) "text and more text") would be turned into the foll
 
 (Vertical proved the easiest way to visually represent this presuming no existing knowledge of usual List representations, sorry)
 
-concat
-(
-+
-(
-12
-13
-)
-"text and more text"
-)
+concat \n
+( \n
++ \n
+( \n
+12 \n
+13 \n
+) \n
+"text and more text" \n
+) \n
 
 
 

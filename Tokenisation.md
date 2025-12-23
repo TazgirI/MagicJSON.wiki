@@ -1,12 +1,13 @@
 To build a [[Statement]], every Statement is Tokenised before being fed into the TokensToHolder to make the Statement object.
 
-Each file is processed letter by letter through loop
+Each .txt file is processed letter by letter through the Loop
 
 ### Loop
 
-(EndChar and SoloChar, are Registers (lists) that are filled with specific letters by MagicJSON and any supplementary mods when the server starts)
+EndChar and SoloChar, are Registers (lists) that are filled with specific letters by MagicJSON and any supplementary mods that are used to check a specific letters purposes
 
-- CurrentToken is a string (list of letters) that is made from sequential letters being added to it
+CurrentToken is a string (list of letters) that is made from sequential letters being added to it
+
 - If the current letter is an EndChar, CurrentToken is added the list of tokens and set to an empty string
 - If the current letter is a SoloChar, the current letter is immediately added to the list of tokens as a string of just itself<sup>*1</sup>. Tokenisation then skips to the next letter
 - If the CurrentToken is '"' then it will add '"' to the current token then cycle through the upcoming letters adding them to the current token until a second '"' is hit or the end of the Statement is reached. The current token is then added to the list of tokens. i.e "text inside quotation marks" will be added to the list of tokens as it's whole self, quotation marks include. Tokenisation then skips to the next letter after the second '"'

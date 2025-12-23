@@ -11,7 +11,7 @@ Each file is processed letter by letter through the following loop:
 - If this last step is reached then the current letter is added to the current token and it skips to the next letter
 
 
-### Example
+### Examples
 
 concat(+(12 13) "text and more text") would be turned into the following list with the default MagicJSON Registers:
 

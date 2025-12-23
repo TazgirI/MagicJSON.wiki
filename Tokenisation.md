@@ -12,7 +12,17 @@ The tokens used during pre-processing are collected from Registers to fill the t
 
 For instance concat(+(12 13) "text and more text") would be turned into the following list with the default MagicJSON Registers:
 
-concat  (  +  (  12  13  )  "text and more text"  )
+(Vertical proved the easiest way to visually represent this presuming no existing knowledge of usual List representations, sorry)
+
+concat
+(
++
+(
+12
+13
+)
+"text and more text"
+)
 
 
 

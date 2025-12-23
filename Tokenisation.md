@@ -1,4 +1,4 @@
-To build a statement every [[Statement]] is Tokenised before being fed into the TokensToHolder to make the Statement object.
+To build a [[Statement]], every Statement is Tokenised before being fed into the TokensToHolder to make the Statement object.
 
 The tokens used during pre-processing are collected from Registers to fill the types needed to match the following rules, the file is processed letter by letter: 
 

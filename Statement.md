@@ -11,5 +11,3 @@ Statements follow a few basic rules as they are designed to require much less pr
 - Operations are performed left to right, no bidmas 
 
 
-### There was another thing planned for here but I forgot // TODO
-

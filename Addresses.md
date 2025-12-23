@@ -1,4 +1,4 @@
-Every Statement will be stored at an address so it can be executed from just a string, this address will always be "namespace:path/file" 
+Every Statement will be stored at an address so it can be executed from just a string, this address will always be `**"namespace:path/file"**` 
 where: 
 
 ("data location" refers to "data/namespace/magicjson/statement/")

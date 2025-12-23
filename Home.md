@@ -1,3 +1,3 @@
-This wiki is designed to be usable by those with minimal wider programming knowledge so all articles targeted at people looking to write MagicJSON statements use simplified language or provide analogies for any uncommon terms and avoid delving into more advanced topics within their main body. 
+This wiki is designed to be usable by those with minimal wider programming knowledge so all articles targeted at people just looking to write MagicJSON statements use simplified language or provide analogies for any uncommon terms and avoid delving into more advanced topics within their main body. 
 
 If you are looking for any more in depth parts of an article aimed at the wider audience then look for numbered asterisks that correspond to the "## Advanced Notes" at the bottom of the page.

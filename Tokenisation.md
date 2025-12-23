@@ -1,6 +1,6 @@
 To build a [[Statement]], every Statement is Tokenised before being fed into the TokensToHolder to make the Statement object.
 
-Each file is processed letter by letter through the following loop: 
+Each file is processed letter by letter through loop
 
 ### Loop
 
